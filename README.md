@@ -1,6 +1,8 @@
-# Electrostatic skeletons of convex polygons: Huang's Conjecture 1.5 and Huang's Theorem 1.4
+# Every convex polygon has an electrostatic skeleton
 
-Sukhraj Sachdeva, 2026-11-30. Zenodo: [10.5281/zenodo.24670761](https://doi.org/10.5281/zenodo.24670761) (reserved; live once published).
+Paper title: *Electrostatic skeletons of convex polygons: Huang's Conjecture 1.5 and Huang's Theorem 1.4*.
+
+Sukhraj Sachdeva, 2026-11-30. Zenodo: [10.5281/zenodo.24670761](https://doi.org/10.5281/zenodo.24670761).
 
 This paper proves Huang's Conjecture 1.5 (the strict descent condition holds for every convex polygon). It also gives a complete proof of Huang's Theorem 1.4 ([arXiv:2604.03861](https://arxiv.org/abs/2604.03861)). Hence every convex polygon with n edges has an electrostatic skeleton, whose support is a union of at most 2n−3 compact arcs.
 
