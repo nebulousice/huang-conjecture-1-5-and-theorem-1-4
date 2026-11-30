@@ -1,0 +1,128 @@
+@Pipeline.HuangKernel.kernel_deriv_neg : ∀ {δ θ τ : ℝ},
+  0 < δ →
+    δ < Real.pi →
+      Real.pi < θ →
+        θ < Real.pi + δ →
+          ∀ (σ : ℝ),
+            τ ∈ Pipeline.HuangKernel.I δ θ →
+              deriv (fun t => Pipeline.HuangKernel.k σ t) τ +
+                  Pipeline.HuangKernel.lam δ θ * Pipeline.HuangKernel.k σ τ <
+                0
+@Pipeline.HuangLemmaU.lemmaU : ∀ {δ : ℝ},
+  0 < δ →
+    δ < Real.pi →
+      ∀ {ν : MeasureTheory.Measure ℂ} [MeasureTheory.IsFiniteMeasure ν] {F : Set ℂ},
+        IsCompact F →
+          F ⊆ Pipeline.HuangLemmaU.W δ →
+            ν Fᶜ = 0 →
+              0 < ν Pipeline.HuangLemmaU.ray0ᶜ →
+                0 < ν (Pipeline.HuangLemmaU.rayδ δ)ᶜ →
+                  ∀ {r : ℝ},
+                    0 < r →
+                      (Set.Ioo δ (2 * Real.pi) ⊆ Pipeline.HuangLemmaU.Θ F r ∧
+                          ∀ θ ∈ Pipeline.HuangLemmaU.Θ F r,
+                            HasDerivAt (Pipeline.HuangLemmaU.G ν r)
+                                (1 / 2 *
+                                  ∫ (x : ℂ) in F \ {0},
+                                    Pipeline.HuangKernel.k (Pipeline.HuangLemmaU.σx r x) (θ - x.arg) ∂ν)
+                                θ ∧
+                              HasDerivAt (deriv (Pipeline.HuangLemmaU.G ν r))
+                                (1 / 2 *
+                                  ∫ (x : ℂ) in F \ {0},
+                                    deriv (fun t => Pipeline.HuangKernel.k (Pipeline.HuangLemmaU.σx r x) t)
+                                      (θ - x.arg) ∂ν)
+                                θ) ∧
+                        (∀ θ ∈ Set.Ioc δ Real.pi, 0 < deriv (Pipeline.HuangLemmaU.G ν r) θ) ∧
+                          (∀ θ ∈ Set.Ico (Real.pi + δ) (2 * Real.pi), deriv (Pipeline.HuangLemmaU.G ν r) θ < 0) ∧
+                            ∃ θs ∈ Set.Ioo Real.pi (Real.pi + δ),
+                              (deriv (Pipeline.HuangLemmaU.G ν r) θs = 0 ∧
+                                  (∀ θ ∈ Set.Ioo Real.pi (Real.pi + δ),
+                                      deriv (Pipeline.HuangLemmaU.G ν r) θ = 0 → θ = θs) ∧
+                                    deriv (deriv (Pipeline.HuangLemmaU.G ν r)) θs < 0 ∧
+                                      (∀ θ ∈ Set.Ioo δ θs, 0 < deriv (Pipeline.HuangLemmaU.G ν r) θ) ∧
+                                        ∀ θ ∈ Set.Ioo θs (2 * Real.pi), deriv (Pipeline.HuangLemmaU.G ν r) θ < 0) ∧
+                                (StrictMonoOn (Pipeline.HuangLemmaU.G ν r) (Set.Ioc δ θs) ∧
+                                    StrictAntiOn (Pipeline.HuangLemmaU.G ν r) (Set.Ico θs (2 * Real.pi)) ∧
+                                      (↑r * Complex.exp (↑δ * Complex.I) ∉ F →
+                                          0 < deriv (Pipeline.HuangLemmaU.G ν r) δ ∧
+                                            StrictMonoOn (Pipeline.HuangLemmaU.G ν r) (Set.Icc δ θs)) ∧
+                                        (↑r ∉ F →
+                                          deriv (Pipeline.HuangLemmaU.G ν r) (2 * Real.pi) < 0 ∧
+                                            StrictAntiOn (Pipeline.HuangLemmaU.G ν r) (Set.Icc θs (2 * Real.pi)))) ∧
+                                  ∀ (θ₁ θ₂ : ℝ),
+                                    δ ≤ θ₁ →
+                                      θ₁ < θ₂ →
+                                        θ₂ ≤ 2 * Real.pi →
+                                          Pipeline.HuangLemmaU.G ν r θ₁ = Pipeline.HuangLemmaU.G ν r θ₂ →
+                                            (θ₁ = δ → ↑r * Complex.exp (↑θ₁ * Complex.I) ∉ F) →
+                                              (θ₂ = 2 * Real.pi → ↑r ∉ F) →
+                                                θ₁ < θs ∧
+                                                  θs < θ₂ ∧
+                                                    0 < deriv (Pipeline.HuangLemmaU.G ν r) θ₁ ∧
+                                                      deriv (Pipeline.HuangLemmaU.G ν r) θ₂ < 0
+@Pipeline.HuangLemmaU.lemmaU_support : ∀ {δ : ℝ},
+  0 < δ →
+    δ < Real.pi →
+      ∀ {ν : MeasureTheory.Measure ℂ} [MeasureTheory.IsFiniteMeasure ν],
+        IsCompact ν.support →
+          ν.support ⊆ Pipeline.HuangLemmaU.W δ →
+            0 < ν Pipeline.HuangLemmaU.ray0ᶜ →
+              0 < ν (Pipeline.HuangLemmaU.rayδ δ)ᶜ →
+                ∀ {r : ℝ},
+                  0 < r →
+                    (Set.Ioo δ (2 * Real.pi) ⊆ Pipeline.HuangLemmaU.Θ ν.support r ∧
+                        ∀ θ ∈ Pipeline.HuangLemmaU.Θ ν.support r,
+                          HasDerivAt (Pipeline.HuangLemmaU.G ν r)
+                              (1 / 2 *
+                                ∫ (x : ℂ) in ν.support \ {0},
+                                  Pipeline.HuangKernel.k (Pipeline.HuangLemmaU.σx r x) (θ - x.arg) ∂ν)
+                              θ ∧
+                            HasDerivAt (deriv (Pipeline.HuangLemmaU.G ν r))
+                              (1 / 2 *
+                                ∫ (x : ℂ) in ν.support \ {0},
+                                  deriv (fun t => Pipeline.HuangKernel.k (Pipeline.HuangLemmaU.σx r x) t)
+                                    (θ - x.arg) ∂ν)
+                              θ) ∧
+                      (∀ θ ∈ Set.Ioc δ Real.pi, 0 < deriv (Pipeline.HuangLemmaU.G ν r) θ) ∧
+                        (∀ θ ∈ Set.Ico (Real.pi + δ) (2 * Real.pi), deriv (Pipeline.HuangLemmaU.G ν r) θ < 0) ∧
+                          ∃ θs ∈ Set.Ioo Real.pi (Real.pi + δ),
+                            (deriv (Pipeline.HuangLemmaU.G ν r) θs = 0 ∧
+                                (∀ θ ∈ Set.Ioo Real.pi (Real.pi + δ),
+                                    deriv (Pipeline.HuangLemmaU.G ν r) θ = 0 → θ = θs) ∧
+                                  deriv (deriv (Pipeline.HuangLemmaU.G ν r)) θs < 0 ∧
+                                    (∀ θ ∈ Set.Ioo δ θs, 0 < deriv (Pipeline.HuangLemmaU.G ν r) θ) ∧
+                                      ∀ θ ∈ Set.Ioo θs (2 * Real.pi), deriv (Pipeline.HuangLemmaU.G ν r) θ < 0) ∧
+                              (StrictMonoOn (Pipeline.HuangLemmaU.G ν r) (Set.Ioc δ θs) ∧
+                                  StrictAntiOn (Pipeline.HuangLemmaU.G ν r) (Set.Ico θs (2 * Real.pi)) ∧
+                                    (↑r * Complex.exp (↑δ * Complex.I) ∉ ν.support →
+                                        0 < deriv (Pipeline.HuangLemmaU.G ν r) δ ∧
+                                          StrictMonoOn (Pipeline.HuangLemmaU.G ν r) (Set.Icc δ θs)) ∧
+                                      (↑r ∉ ν.support →
+                                        deriv (Pipeline.HuangLemmaU.G ν r) (2 * Real.pi) < 0 ∧
+                                          StrictAntiOn (Pipeline.HuangLemmaU.G ν r) (Set.Icc θs (2 * Real.pi)))) ∧
+                                ∀ (θ₁ θ₂ : ℝ),
+                                  δ ≤ θ₁ →
+                                    θ₁ < θ₂ →
+                                      θ₂ ≤ 2 * Real.pi →
+                                        Pipeline.HuangLemmaU.G ν r θ₁ = Pipeline.HuangLemmaU.G ν r θ₂ →
+                                          (θ₁ = δ → ↑r * Complex.exp (↑θ₁ * Complex.I) ∉ ν.support) →
+                                            (θ₂ = 2 * Real.pi → ↑r ∉ ν.support) →
+                                              θ₁ < θs ∧
+                                                θs < θ₂ ∧
+                                                  0 < deriv (Pipeline.HuangLemmaU.G ν r) θ₁ ∧
+                                                    deriv (Pipeline.HuangLemmaU.G ν r) θ₂ < 0
+@Pipeline.HuangLemmaU.remarkU_support : ∀ {δ : ℝ},
+  δ < Real.pi →
+    ∀ {ν : MeasureTheory.Measure ℂ} [MeasureTheory.IsFiniteMeasure ν],
+      IsCompact ν.support →
+        ν.support ⊆ Pipeline.HuangLemmaU.W δ →
+          ν Pipeline.HuangLemmaU.ray0ᶜ = 0 → ∀ {r : ℝ}, 0 < r → deriv (Pipeline.HuangLemmaU.G ν r) Real.pi = 0
+'Pipeline.HuangKernel.kernel_deriv_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pipeline.HuangLemmaU.lemmaU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pipeline.HuangLemmaU.lemmaU_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pipeline.HuangLemmaU.remarkU_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- versions (2026-11-30T01:54Z)
+Lean (version 4.37.0-rc1, x86_64-w64-windows-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+leanprover/lean4:v4.37.0-rc1
+   "rev": "8ec7bd8e5f837ab7e335374928e18341c4e9f385",

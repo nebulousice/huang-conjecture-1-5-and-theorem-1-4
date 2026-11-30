@@ -1,0 +1,2 @@
+# nb6_check_b3 seed=95 family=random
+TOTAL {'shapes': 25, 'samples': 2308, 'b3_fail': 0, 'max_rel_err': np.float64(3.450442869163584e-14)}

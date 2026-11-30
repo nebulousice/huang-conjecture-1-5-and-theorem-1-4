@@ -1,0 +1,30 @@
+CASE trap12 c=2  vertices [ 0.   +0.j    -2.656+1.412j -1.187-0.614j -0.706-0.87j ]  edge lengths [3.008 2.503 0.545 1.121]
+   edge order along the boundary: c' -> a -> c -> b   (each edge from u=0 to u=1, counter-clockwise)
+   tie z=-0.8059-0.3371i level -0.3480 typ death_mid own_branch False maximal True
+   mu=0.65: 4 changes: c' u=0.475 ->-1 (|u_mu| nearby max 7.26e-03); c' u=0.898 ->+1 (|u_mu| nearby max 4.55e-03); a u=0.144 ->-1 (|u_mu| nearby max 7.54e-03); b u=0.074 ->+1 (|u_mu| nearby max 1.47e-02)
+CASE trap12 c=1  vertices [ 0.   +0.j    -2.656+1.412j -1.187-0.614j -0.706-0.87j ]  edge lengths [3.008 2.503 0.545 1.121]
+   edge order along the boundary: a -> c -> b -> c'   (each edge from u=0 to u=1, counter-clockwise)
+   tie z=-0.7358-0.3056i level -0.3945 typ death_mid own_branch False maximal False
+CASE iso b=0.26 s=0.96 c=0  vertices [ 0.   +0.j    -0.147+0.506j -1.741+1.315j -0.908-1.54j ]  edge lengths [0.527 1.788 2.974 1.788]
+   edge order along the boundary: c -> b -> c' -> a   (each edge from u=0 to u=1, counter-clockwise)
+   tie z=-0.5125+0.1248i level -0.3757 typ death_mid own_branch False maximal True
+CASE iso b=0.20 s=0.96 c=0  vertices [ 0.   +0.j    -0.176+0.604j -1.478+1.612j -0.556-1.55j ]  edge lengths [0.629 1.647 3.294 1.647]
+   edge order along the boundary: c -> b -> c' -> a   (each edge from u=0 to u=1, counter-clockwise)
+   tie z=-0.8425+0.0820i level -0.5310 typ death_mid own_branch False maximal False
+   mu=0.25: 4 changes: b u=0.885 ->+1 (|u_mu| nearby max 3.92e-03); c' u=0.041 ->-1 (|u_mu| nearby max 4.59e-03); c' u=0.454 ->+1 (|u_mu| nearby max 1.16e-02); a u=0.911 ->-1 (|u_mu| nearby max 1.42e-02)
+   mu=0.30: 4 changes: b u=0.711 ->+1 (|u_mu| nearby max 6.27e-03); c' u=0.165 ->-1 (|u_mu| nearby max 4.34e-03); c' u=0.432 ->+1 (|u_mu| nearby max 6.66e-03); a u=0.880 ->-1 (|u_mu| nearby max 1.39e-02)
+   mu=0.70: 4 changes: b u=0.124 ->+1 (|u_mu| nearby max 1.31e-02); c' u=0.575 ->-1 (|u_mu| nearby max 7.03e-03); c' u=0.841 ->+1 (|u_mu| nearby max 5.25e-03); a u=0.296 ->-1 (|u_mu| nearby max 8.14e-03)
+   mu=0.75: 4 changes: b u=0.093 ->+1 (|u_mu| nearby max 1.23e-02); c' u=0.553 ->-1 (|u_mu| nearby max 1.00e-02); c' u=0.962 ->+1 (|u_mu| nearby max 4.38e-03); a u=0.120 ->-1 (|u_mu| nearby max 4.64e-03)
+CASE rand8 c=0  vertices [ 0.   +0.j    -1.289+0.376j -3.317+0.583j -1.682-0.667j]  edge lengths [1.342 2.039 2.058 1.809]
+   edge order along the boundary: c -> b -> c' -> a   (each edge from u=0 to u=1, counter-clockwise)
+   tie z=-1.3525-0.0889i level -0.2789 typ death_mid own_branch False maximal True
+   mu=0.50: 4 changes: b u=0.972 ->+1 (|u_mu| nearby max 4.56e-03); c' u=0.021 ->-1 (|u_mu| nearby max 1.25e-02); c' u=0.525 ->+1 (|u_mu| nearby max 9.17e-03); a u=0.791 ->-1 (|u_mu| nearby max 1.38e-02)
+   mu=0.55: 4 changes: b u=0.889 ->+1 (|u_mu| nearby max 9.22e-03); c' u=0.115 ->-1 (|u_mu| nearby max 4.04e-03); c' u=0.454 ->+1 (|u_mu| nearby max 5.85e-03); a u=0.749 ->-1 (|u_mu| nearby max 1.04e-02)
+CASE rand18 c=3  vertices [ 0.   +0.j    -1.068+2.102j -0.987-0.425j  0.117-1.058j]  edge lengths [2.358 2.528 1.272 1.064]
+   edge order along the boundary: b -> c' -> a -> c   (each edge from u=0 to u=1, counter-clockwise)
+   tie z=-0.4779-0.2076i level -0.3348 typ death_mid own_branch False maximal True
+   mu=0.35: 4 changes: b u=0.923 ->+1 (|u_mu| nearby max 5.80e-03); c' u=0.066 ->-1 (|u_mu| nearby max 3.73e-03); c' u=0.504 ->+1 (|u_mu| nearby max 6.85e-03); a u=0.856 ->-1 (|u_mu| nearby max 1.19e-02)
+CASE rand22 c=3  vertices [ 0.   +0.j    -1.747+1.636j -1.133-1.337j -0.057-0.116j]  edge lengths [2.393 3.036 1.627 0.129]
+   edge order along the boundary: b -> c' -> a -> c   (each edge from u=0 to u=1, counter-clockwise)
+   tie z=-0.1348-0.0346i level -0.1287 typ death_mid own_branch False maximal True
+   mu=0.60: 4 changes: b u=0.021 ->+1 (|u_mu| nearby max 5.13e-02); c' u=0.911 ->-1 (|u_mu| nearby max 2.69e-03); c' u=0.977 ->+1 (|u_mu| nearby max 1.70e-02); a u=0.070 ->-1 (|u_mu| nearby max 5.29e-03)

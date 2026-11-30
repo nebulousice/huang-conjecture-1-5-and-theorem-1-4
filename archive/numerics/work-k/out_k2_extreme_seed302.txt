@@ -1,0 +1,2 @@
+# k2_exposure extreme seed 302 numpy 2.5.5 python 3.12.10
+TOTAL {'shapes': 36, 'triples': 144, 'exposed': 51, 'balanced': 0, 'shapes_exposed': {0: 0, 1: 21, 2: 15, 3: 0, 4: 0}, 'far_max': 11, 'far_max_exposed': 11, 'far_max_notexposed': 0, 'far_nonmax': 2, 'lens_cases': 0, 'lens_ok': 0, 'min_margin': np.float64(0.2942251058839825), 'births': 0}

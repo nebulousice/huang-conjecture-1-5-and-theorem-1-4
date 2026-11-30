@@ -1,0 +1,18 @@
+# kexp1_pencil isosceles seed 0 numpy 2.5.5 python 3.12.10 UMIN 0.020 NE 220
+BZ-FAIL iso b=0.08 s=0.96 c=0 exposed=True margin=0.036 wind=0 ties=0 farmax=0 worst=4 mu in [0.360, 0.640] (57 values)
+BZ-FAIL iso b=0.14 s=0.96 c=0 exposed=True margin=0.139 wind=0 ties=0 farmax=0 worst=4 mu in [0.305, 0.695] (79 values)
+BZ-FAIL iso b=0.20 s=0.96 c=0 exposed=True margin=0.259 wind=-1 ties=1 farmax=0 worst=4 mu in [0.230, 0.770] (48 values)
+BZ-FAIL iso b=0.26 s=0.96 c=0 exposed=True margin=0.417 wind=-1 ties=1 farmax=1 worst=4 mu in [0.125, 0.875] (2 values)
+BZ-FAIL iso b=0.32 s=0.96 c=1 exposed=False margin=-0.190 wind=-1 ties=1 farmax=0 worst=4 mu in [0.455, 0.485] (7 values)
+BZ-FAIL iso b=0.32 s=0.96 c=3 exposed=False margin=-0.190 wind=-1 ties=1 farmax=0 worst=4 mu in [0.515, 0.545] (7 values)
+BZ-FAIL iso b=0.38 s=0.96 c=1 exposed=False margin=-0.411 wind=0 ties=0 farmax=0 worst=4 mu in [0.240, 0.365] (26 values)
+BZ-FAIL iso b=0.38 s=0.96 c=3 exposed=False margin=-0.411 wind=0 ties=0 farmax=0 worst=4 mu in [0.635, 0.760] (26 values)
+BZ-FAIL iso b=0.62 s=0.96 c=1 exposed=False margin=-0.411 wind=0 ties=0 farmax=0 worst=4 mu in [0.635, 0.760] (26 values)
+BZ-FAIL iso b=0.62 s=0.96 c=3 exposed=False margin=-0.411 wind=0 ties=0 farmax=0 worst=4 mu in [0.240, 0.365] (26 values)
+BZ-FAIL iso b=0.68 s=0.96 c=1 exposed=False margin=-0.190 wind=-1 ties=1 farmax=0 worst=4 mu in [0.515, 0.545] (7 values)
+BZ-FAIL iso b=0.68 s=0.96 c=3 exposed=False margin=-0.190 wind=-1 ties=1 farmax=0 worst=4 mu in [0.455, 0.485] (7 values)
+BZ-FAIL iso b=0.74 s=0.96 c=2 exposed=True margin=0.417 wind=-1 ties=1 farmax=1 worst=4 mu in [0.125, 0.875] (2 values)
+BZ-FAIL iso b=0.80 s=0.96 c=2 exposed=True margin=0.259 wind=-1 ties=1 farmax=0 worst=4 mu in [0.230, 0.770] (48 values)
+BZ-FAIL iso b=0.86 s=0.96 c=2 exposed=True margin=0.139 wind=0 ties=0 farmax=0 worst=4 mu in [0.305, 0.695] (79 values)
+BZ-FAIL iso b=0.92 s=0.96 c=2 exposed=True margin=0.036 wind=0 ties=0 farmax=0 worst=4 mu in [0.360, 0.640] (57 values)
+TOTAL {'shapes': 30, 'triples': 120, 'exposed': 36, 'bz_exposed': 28, 'bz_nonexposed': 76, 'nonexposed': 84, 'farmax': 6, 'bz_farmax': 4, 'wind': {-1: 76, 0: 44}, 'bz_by_wind': {-1: 68, 0: 36}, 'ties_hist': {0: 78, 1: 42}}

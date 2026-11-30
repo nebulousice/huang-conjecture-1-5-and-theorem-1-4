@@ -1,0 +1,2 @@
+# k2_exposure parallelogram seed 0 numpy 2.5.5 python 3.12.10
+TOTAL {'shapes': 27, 'triples': 108, 'exposed': 27, 'balanced': 26, 'shapes_exposed': {0: 0, 1: 27, 2: 0, 3: 0, 4: 0}, 'far_max': 0, 'far_max_exposed': 0, 'far_max_notexposed': 0, 'far_nonmax': 8, 'lens_cases': 0, 'lens_ok': 0, 'min_margin': inf, 'births': 0}

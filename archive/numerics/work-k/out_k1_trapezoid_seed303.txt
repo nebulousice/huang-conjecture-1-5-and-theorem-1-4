@@ -1,0 +1,8 @@
+# k1_farbranch trapezoid seed 303 numpy 2.5.5 python 3.12.10
+FLAG trap2 ang/pi=[0.1951 0.5572 0.4428 0.8049] {'ridge_far': 248, 'ridge_far_Jge0': 4, 'far': 248, 'far_Jge0': 4, 'far_Jge0_bad': 0, 'maxK': -0.9816088320016829, 'dsign': 0, 'arcs': 1}
+FLAG trap5 ang/pi=[0.7264 0.4689 0.5311 0.2736] {'ridge_far': 278, 'ridge_far_Jge0': 9, 'far': 292, 'far_Jge0': 14, 'far_Jge0_bad': 0, 'maxK': -1.0790964964253624, 'dsign': 0, 'arcs': 2}
+FLAG trap17 ang/pi=[0.5253 0.5544 0.4456 0.4747] {'ridge_far': 294, 'ridge_far_Jge0': 16, 'far': 298, 'far_Jge0': 20, 'far_Jge0_bad': 0, 'maxK': -1.2520302673130304, 'dsign': 0, 'arcs': 1}
+FLAG trap23 ang/pi=[0.5439 0.4977 0.5023 0.4561] {'ridge_far': 284, 'ridge_far_Jge0': 9, 'far': 300, 'far_Jge0': 25, 'far_Jge0_bad': 0, 'maxK': -1.2123791738066976, 'dsign': 0, 'arcs': 1}
+FLAG trap24 ang/pi=[0.6573 0.7364 0.2636 0.3427] {'ridge_far': 264, 'ridge_far_Jge0': 4, 'far': 291, 'far_Jge0': 11, 'far_Jge0_bad': 0, 'maxK': -1.0892475929015986, 'dsign': 0, 'arcs': 2}
+TOTAL {'ridge_far': 2861, 'ridge_far_Jge0': 42, 'far': 5403, 'far_Jge0': 85, 'far_Jge0_bad': 0, 'maxK': -0.9816088320016829, 'dsign': 0, 'arcs': 37}
+TIES [(('death_mid', 'far', 'max'), 4), (('death_mid', 'far', 'nonmax'), 5), (('min', 'own', 'max'), 33), (('min', 'own', 'nonmax'), 5)]

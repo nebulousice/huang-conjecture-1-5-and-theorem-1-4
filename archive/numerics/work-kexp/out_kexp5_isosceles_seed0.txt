@@ -1,0 +1,6 @@
+# kexp5_cornercut isosceles seed 0 numpy 2.5.5 python 3.12.10 FS (0.0, 0.05, 0.1, 0.2, 0.3, 0.4, 0.48)
+CUT-FAIL iso b=0.14 s=0.96 c=0 exposed=True farmax=0
+CUT-FAIL iso b=0.20 s=0.96 c=0 exposed=True farmax=0
+CUT-FAIL iso b=0.80 s=0.96 c=2 exposed=True farmax=0
+CUT-FAIL iso b=0.86 s=0.96 c=2 exposed=True farmax=0
+TOTAL {'all': {'n': 120, 'ok': 108, 'hist': {0.0: 104, 0.4: 2, None: 12, 0.05: 2}}, 'exposed': {'n': 36, 'ok': 32, 'hist': {0.0: 28, 0.4: 2, None: 4, 0.05: 2}}, 'farmax': {'n': 6, 'ok': 6, 'hist': {0.05: 2, 0.0: 4}}, 'shapes': 30}

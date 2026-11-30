@@ -1,0 +1,14 @@
+== seed 101 poly 4: longest edge 2, len/scale 1.962, width/scale min 0.0045 max 0.0506, closure 7.9e-12
+   label 0: grid components 1, sizes [1088]
+   label 1: grid components 0, sizes []
+   label 2: grid components 1, sizes [2697]
+   label 3: grid components 0, sizes []
+   label 4: grid components 1, sizes [1315]
+   label sequences across the strip (from edge 2 to the opposite side): {(2, 0): 136, (2, 4): 164}
+== seed 101 poly 57: longest edge 2, len/scale 1.640, width/scale min 0.0073 max 0.0272, closure 1.1e-12
+   label 0: grid components 1, sizes [224]
+   label 1: grid components 0, sizes []
+   label 2: grid components 1, sizes [2614]
+   label 3: grid components 0, sizes []
+   label 4: grid components 1, sizes [2262]
+   label sequences across the strip (from edge 2 to the opposite side): {(2, 0): 28, (2, 4): 272}

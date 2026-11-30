@@ -1,0 +1,3 @@
+# k1_farbranch extreme seed 302 numpy 2.5.5 python 3.12.10
+TOTAL {'ridge_far': 2126, 'ridge_far_Jge0': 0, 'far': 4350, 'far_Jge0': 20, 'far_Jge0_bad': 0, 'maxK': -0.5355093936892361, 'dsign': 0, 'arcs': 48}
+TIES [(('death_mid', 'far', 'max'), 11), (('death_mid', 'far', 'nonmax'), 2), (('min', 'own', 'max'), 28), (('min', 'own', 'nonmax'), 12)]

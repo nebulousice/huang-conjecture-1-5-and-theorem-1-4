@@ -1,0 +1,18 @@
+# kexp1_pencil trapezoid seed 303 numpy 2.5.5 python 3.12.10 UMIN 0.020 NE 220
+BZ-FAIL trap0 c=0 exposed=True margin=0.121 wind=0 ties=0 farmax=0 worst=4 mu in [0.315, 0.780] (94 values)
+BZ-FAIL trap4 c=2 exposed=True margin=0.142 wind=0 ties=0 farmax=0 worst=4 mu in [0.190, 0.545] (72 values)
+BZ-FAIL trap7 c=0 exposed=False margin=-0.495 wind=0 ties=0 farmax=0 worst=4 mu in [0.520, 0.550] (7 values)
+BZ-FAIL trap7 c=2 exposed=False margin=-0.559 wind=0 ties=0 farmax=0 worst=4 mu in [0.535, 0.555] (5 values)
+BZ-FAIL trap10 c=0 exposed=False margin=-0.576 wind=0 ties=0 farmax=0 worst=4 mu in [0.400, 0.590] (39 values)
+BZ-FAIL trap10 c=2 exposed=False margin=-0.263 wind=0 ties=0 farmax=0 worst=4 mu in [0.385, 0.615] (47 values)
+BZ-FAIL trap11 c=1 exposed=False margin=-0.306 wind=-1 ties=0 farmax=0 worst=4 mu in [0.370, 0.830] (28 values)
+BZ-FAIL trap11 c=3 exposed=False margin=-0.226 wind=0 ties=0 farmax=0 worst=4 mu in [0.305, 0.660] (72 values)
+BZ-FAIL trap12 c=1 exposed=True margin=0.250 wind=-1 ties=1 farmax=0 worst=4 mu in [0.475, 0.485] (3 values)
+BZ-FAIL trap12 c=2 exposed=True margin=0.403 wind=-1 ties=1 farmax=1 worst=4 mu in [0.615, 0.680] (14 values)
+BZ-FAIL trap14 c=1 exposed=False margin=-0.159 wind=-1 ties=0 farmax=0 worst=4 mu in [0.295, 0.730] (34 values)
+BZ-FAIL trap14 c=3 exposed=False margin=-0.251 wind=-1 ties=1 farmax=0 worst=4 mu in [0.115, 0.685] (4 values)
+BZ-FAIL trap18 c=0 exposed=False margin=-0.093 wind=0 ties=0 farmax=0 worst=4 mu in [0.355, 0.475] (25 values)
+BZ-FAIL trap19 c=0 exposed=False margin=-0.503 wind=-1 ties=0 farmax=0 worst=4 mu in [0.430, 0.460] (7 values)
+BZ-FAIL trap19 c=2 exposed=True margin=0.037 wind=0 ties=0 farmax=0 worst=4 mu in [0.450, 0.725] (56 values)
+BZ-FAIL trap28 c=2 exposed=True margin=0.101 wind=0 ties=0 farmax=0 worst=4 mu in [0.240, 0.725] (98 values)
+TOTAL {'shapes': 30, 'triples': 120, 'exposed': 36, 'bz_exposed': 30, 'bz_nonexposed': 74, 'nonexposed': 84, 'farmax': 4, 'bz_farmax': 3, 'wind': {-1: 73, 0: 47}, 'bz_by_wind': {-1: 67, 0: 37}, 'ties_hist': {0: 73, 1: 47}}

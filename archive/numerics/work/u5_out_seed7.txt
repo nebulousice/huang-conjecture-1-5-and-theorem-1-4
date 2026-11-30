@@ -1,0 +1,49 @@
+n=4 eps=3e-02 rep=0: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) 599.6808974982634
+n=4 eps=3e-02 rep=1: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) None
+n=4 eps=3e-02 rep=2: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) None
+n=4 eps=3e-02 rep=3: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) None
+n=4 eps=1e-02 rep=0: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) None
+n=4 eps=1e-02 rep=1: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) None
+n=4 eps=1e-02 rep=2: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) 1274.8267876562836
+n=4 eps=1e-02 rep=3: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) None
+n=4 eps=3e-03 rep=0: window label components [1, 1, 1, 1] ; ties 3 (active 2) births 0 ; min alpha+beta (death, active) 968.4755104331446
+n=4 eps=3e-03 rep=1: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) 2931.7270503562386
+n=4 eps=3e-03 rep=2: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) None
+n=4 eps=3e-03 rep=3: window label components [1, 1, 1, 1] ; ties 4 (active 2) births 0 ; min alpha+beta (death, active) 1775.1248082340871
+n=5 eps=3e-02 rep=0: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.9960554878826273
+n=5 eps=3e-02 rep=1: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.724312333044609
+n=5 eps=3e-02 rep=2: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.509698940315847
+n=5 eps=3e-02 rep=3: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.986629268801769
+n=5 eps=1e-02 rep=0: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.3249941204180202
+n=5 eps=1e-02 rep=1: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.2832212457791297
+n=5 eps=1e-02 rep=2: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.3331854811270096
+n=5 eps=1e-02 rep=3: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.3907182497881374
+n=5 eps=3e-03 rep=0: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.302569030516815
+n=5 eps=3e-03 rep=1: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.2952288844464186
+n=5 eps=3e-03 rep=2: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.279063335995689
+n=5 eps=3e-03 rep=3: window label components [1, 1, 1, 1, 1] ; ties 10 (active 3) births 0 ; min alpha+beta (death, active) 3.314273050756328
+n=6 eps=3e-02 rep=0: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 2.1068223924042684
+n=6 eps=3e-02 rep=1: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 2.3612821983887695
+n=6 eps=3e-02 rep=2: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 2.5326558198635105
+n=6 eps=3e-02 rep=3: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 2.0175543361616644
+n=6 eps=1e-02 rep=0: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 2.041002207826941
+n=6 eps=1e-02 rep=1: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 2.0288602228465464
+n=6 eps=1e-02 rep=2: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 1.9979445730150651
+n=6 eps=1e-02 rep=3: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 2.0225639972448515
+n=6 eps=3e-03 rep=0: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 2.030450223429274
+n=6 eps=3e-03 rep=1: window label components [1, 1, 1, 1, 1, 1] ; ties 18 (active 4) births 0 ; min alpha+beta (death, active) 2.0263896613282424
+n=6 eps=3e-03 rep=2: window label components [1, 1, 1, 1, 1, 1] ; ties 19 (active 4) births 0 ; min alpha+beta (death, active) 2.0085636392859025
+n=6 eps=3e-03 rep=3: window label components [1, 1, 1, 1, 1, 1] ; ties 20 (active 4) births 0 ; min alpha+beta (death, active) 2.0150422772066845
+n=7 eps=3e-02 rep=0: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.9128155375655613
+n=7 eps=3e-02 rep=1: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.6271503636911833
+n=7 eps=3e-02 rep=2: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.7990825503373413
+n=7 eps=3e-02 rep=3: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.725993368506534
+n=7 eps=1e-02 rep=0: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.6193432579194131
+n=7 eps=1e-02 rep=1: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.62739432446417
+n=7 eps=1e-02 rep=2: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.6339097497514303
+n=7 eps=1e-02 rep=3: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.6256397446095439
+n=7 eps=3e-03 rep=0: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.6216016957565205
+n=7 eps=3e-03 rep=1: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.6168483769260433
+n=7 eps=3e-03 rep=2: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.606759497030094
+n=7 eps=3e-03 rep=3: window label components [1, 1, 1, 1, 1, 1, 1] ; ties 35 (active 5) births 0 ; min alpha+beta (death, active) 1.6084567096388958
+TOTAL by (type, active): {('death', False): 369, ('min', True): 58, ('min', False): 287, ('death', True): 110} ; smallest alpha+beta over death ties: all 1.3905, active 1.6068

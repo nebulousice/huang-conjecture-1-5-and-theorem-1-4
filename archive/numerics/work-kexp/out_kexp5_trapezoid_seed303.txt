@@ -1,0 +1,6 @@
+# kexp5_cornercut trapezoid seed 303 numpy 2.5.5 python 3.12.10 FS (0.0, 0.05, 0.1, 0.2, 0.3, 0.4, 0.48)
+CUT-FAIL trap0 c=0 exposed=True farmax=0
+CUT-FAIL trap4 c=2 exposed=True farmax=0
+CUT-FAIL trap19 c=2 exposed=True farmax=0
+CUT-FAIL trap28 c=2 exposed=True farmax=0
+TOTAL {'all': {'n': 120, 'ok': 107, 'hist': {None: 13, 0.0: 104, 0.1: 1, 0.4: 1, 0.2: 1}}, 'exposed': {'n': 36, 'ok': 32, 'hist': {None: 4, 0.0: 30, 0.1: 1, 0.4: 1}}, 'farmax': {'n': 4, 'ok': 4, 'hist': {0.0: 3, 0.4: 1}}, 'shapes': 30}

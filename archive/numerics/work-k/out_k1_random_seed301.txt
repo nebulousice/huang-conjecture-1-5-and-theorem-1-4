@@ -1,0 +1,6 @@
+# k1_farbranch random seed 301 numpy 2.5.5 python 3.12.10
+FLAG rand7 ang/pi=[0.3942 0.5889 0.4458 0.5711] {'ridge_far': 158, 'ridge_far_Jge0': 6, 'far': 160, 'far_Jge0': 8, 'far_Jge0_bad': 0, 'maxK': -1.2653551799472806, 'dsign': 0, 'arcs': 1}
+FLAG rand25 ang/pi=[0.3233 0.486  0.5524 0.6384] {'ridge_far': 146, 'ridge_far_Jge0': 10, 'far': 150, 'far_Jge0': 14, 'far_Jge0_bad': 0, 'maxK': -1.317896648783894, 'dsign': 0, 'arcs': 1}
+FLAG rand26 ang/pi=[0.4065 0.4771 0.4894 0.627 ] {'ridge_far': 209, 'ridge_far_Jge0': 8, 'far': 215, 'far_Jge0': 14, 'far_Jge0_bad': 0, 'maxK': -1.177809560588452, 'dsign': 0, 'arcs': 1}
+TOTAL {'ridge_far': 3739, 'ridge_far_Jge0': 24, 'far': 7650, 'far_Jge0': 136, 'far_Jge0_bad': 0, 'maxK': -0.8279760284298511, 'dsign': 0, 'arcs': 64}
+TIES [(('death_mid', 'far', 'max'), 8), (('death_mid', 'far', 'nonmax'), 8), (('min', 'own', 'max'), 52), (('min', 'own', 'nonmax'), 9)]

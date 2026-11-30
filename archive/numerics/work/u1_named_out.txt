@@ -1,0 +1,17 @@
+== triangle (scalene)  n=3 closure=5.0e-16  comps=[1, 1, 1] own_edge=True  nonadj_ridges=[] (n-3=0) ok
+   ties in polygon: 1, active 1: [((0, 1, 2), 'min', None, None)] ; births active=0, births all=0
+== triangle (thin, obtuse)  n=3 closure=1.1e-15  comps=[1, 1, 1] own_edge=True  nonadj_ridges=[] (n-3=0) ok
+   ties in polygon: 1, active 1: [((0, 1, 2), 'min', None, None)] ; births active=0, births all=0
+== kite  n=4 closure=1.7e-15  comps=[1, 1, 1, 1] own_edge=True  nonadj_ridges=[] (n-3=1) ok
+   ties in polygon: 4, active 4: [((0, 1, 2), 'death', 1, 4.9322), ((0, 1, 3), 'death', 0, 4.9322), ((0, 2, 3), 'min', None, None), ((1, 2, 3), 'min', None, None)] ; births active=0, births all=0
+== square  n=4 closure=1.4e-15  comps=[1, 1, 1, 1] own_edge=True  nonadj_ridges=[] (n-3=1) ok
+   ties in polygon: 4, active 4: [((0, 1, 2), 'death', 1, 2.798024404013673e+16), ((0, 1, 3), 'death', 0, 2331687003344726.0), ((0, 2, 3), 'min', None, None), ((1, 2, 3), 'death', 2, 9326748013378910.0)] ; births active=0, births all=0
+== asymmetric quadrilateral (random, seed 5)  n=4 closure=1.6e-16  comps=[1, 1, 1, 1] own_edge=True  nonadj_ridges=[(0, 2)] (n-3=1) ok
+   ties in polygon: 4, active 2: [((0, 1, 2), 'min', None, None), ((0, 2, 3), 'death', 3, 1.9997)] ; births active=0, births all=0
+case-4 quadrilateral: opening of the non-adjacent pair (0,2) = 0.5800 pi
+== case-4 quadrilateral  n=4 closure=2.2e-15  comps=[1, 1, 1, 1] own_edge=True  nonadj_ridges=[(0, 2)] (n-3=1) ok
+   ties in polygon: 4, active 2: [((0, 1, 2), 'death', 1, 1.8732), ((0, 2, 3), 'min', None, None)] ; births active=0, births all=0
+== pentagon (random)  n=5 closure=1.1e-15  comps=[1, 1, 1, 1, 1] own_edge=True  nonadj_ridges=[(1, 3), (1, 4)] (n-3=2) ok
+   ties in polygon: 7, active 3: [((0, 1, 4), 'death', 0, 3.3089), ((1, 2, 3), 'death', 2, 3.3861), ((1, 3, 4), 'min', None, None)] ; births active=0, births all=0
+== hexagon (random)  n=6 closure=1.2e-15  comps=[1, 1, 1, 1, 1, 1] own_edge=True  nonadj_ridges=[(0, 2), (0, 3), (0, 4)] (n-3=3) ok
+   ties in polygon: 7, active 4: [((0, 1, 2), 'min', None, None), ((0, 2, 3), 'min', None, None), ((0, 3, 4), 'min', None, None), ((0, 4, 5), 'death', 5, 21.799)] ; births active=0, births all=0

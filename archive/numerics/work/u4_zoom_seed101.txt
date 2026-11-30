@@ -1,0 +1,32 @@
+== seed 101 poly 4 n=5 interior angles/pi=[0.97  0.584 0.432 0.691 0.323] edge lengths/scale=[0.8909 0.0066 1.9616 0.0033 1.0734]
+   vertex 0 (angle 0.970 pi): labels for r<1e-2*scale: [0, 4] ; edge 4: comps=1 sizes=[6115] attached=True; edge 0: comps=1 sizes=[6112] attached=True;
+   vertex 1 (angle 0.584 pi): labels for r<1e-2*scale: [0, 1, 2] ; edge 0: comps=2 sizes=[5034, 8] attached=False; edge 1: comps=1 sizes=[4310] attached=True;
+   vertex 2 (angle 0.432 pi): labels for r<1e-2*scale: [0, 1, 2] ; edge 1: comps=1 sizes=[4393] attached=True; edge 2: comps=1 sizes=[5268] attached=True;
+   vertex 3 (angle 0.691 pi): labels for r<1e-2*scale: [2, 3, 4] ; edge 2: comps=2 sizes=[4442, 11] attached=False; edge 3: comps=1 sizes=[3860] attached=True;
+   vertex 4 (angle 0.323 pi): labels for r<1e-2*scale: [2, 3, 4] ; edge 3: comps=1 sizes=[4083] attached=True; edge 4: comps=1 sizes=[4981] attached=True;
+   RESULT seed 101 poly 4: every chamber is one grid component in both of its vertex grids and attached to its edge: False
+== seed 101 poly 21 n=6 interior angles/pi=[0.061 0.942 0.845 0.97  0.385 0.797] edge lengths/scale=[0.9209 0.1928 0.1238 0.2163 0.0038 1.3853]
+   vertex 0 (angle 0.061 pi): labels for r<1e-2*scale: [0, 5] ; edge 5: comps=1 sizes=[6182] attached=True; edge 0: comps=1 sizes=[5996] attached=True;
+   vertex 1 (angle 0.942 pi): labels for r<1e-2*scale: [0, 1] ; edge 0: comps=1 sizes=[6840] attached=True; edge 1: comps=1 sizes=[6717] attached=True;
+   vertex 2 (angle 0.845 pi): labels for r<1e-2*scale: [1, 2] ; edge 1: comps=1 sizes=[6530] attached=True; edge 2: comps=1 sizes=[6342] attached=True;
+   vertex 3 (angle 0.970 pi): labels for r<1e-2*scale: [2, 3] ; edge 2: comps=1 sizes=[6449] attached=True; edge 3: comps=1 sizes=[6341] attached=True;
+   vertex 4 (angle 0.385 pi): labels for r<1e-2*scale: [3, 4, 5] ; edge 3: comps=1 sizes=[5862] attached=True; edge 4: comps=1 sizes=[4335] attached=True;
+   vertex 5 (angle 0.797 pi): labels for r<1e-2*scale: [3, 4, 5] ; edge 4: comps=1 sizes=[4103] attached=True; edge 5: comps=1 sizes=[5355] attached=True;
+   RESULT seed 101 poly 21: every chamber is one grid component in both of its vertex grids and attached to its edge: True
+== seed 101 poly 49 n=8 interior angles/pi=[0.934 0.581 0.523 0.97  0.854 0.963 0.693 0.482] edge lengths/scale=[0.2266 0.0124 1.3364 0.1083 0.2454 0.0172 0.108  1.4563]
+   vertex 0 (angle 0.934 pi): labels for r<1e-2*scale: [0, 7] ; edge 7: comps=1 sizes=[6422] attached=True; edge 0: comps=1 sizes=[6130] attached=True;
+   vertex 1 (angle 0.581 pi): labels for r<1e-2*scale: [0, 1, 2] ; edge 0: comps=1 sizes=[5707] attached=True; edge 1: comps=1 sizes=[4753] attached=True;
+   vertex 2 (angle 0.523 pi): labels for r<1e-2*scale: [0, 1, 2] ; edge 1: comps=1 sizes=[4780] attached=True; edge 2: comps=1 sizes=[5952] attached=True;
+   vertex 3 (angle 0.970 pi): labels for r<1e-2*scale: [2, 3] ; edge 2: comps=1 sizes=[6849] attached=True; edge 3: comps=1 sizes=[6452] attached=True;
+   vertex 4 (angle 0.854 pi): labels for r<1e-2*scale: [3, 4] ; edge 3: comps=1 sizes=[6363] attached=True; edge 4: comps=1 sizes=[6396] attached=True;
+   vertex 5 (angle 0.963 pi): labels for r<1e-2*scale: [4, 5] ; edge 4: comps=1 sizes=[6578] attached=True; edge 5: comps=1 sizes=[5283] attached=True;
+   vertex 6 (angle 0.693 pi): labels for r<1e-2*scale: [5, 6] ; edge 5: comps=1 sizes=[5299] attached=True; edge 6: comps=1 sizes=[5942] attached=True;
+   vertex 7 (angle 0.482 pi): labels for r<1e-2*scale: [6, 7] ; edge 6: comps=1 sizes=[5988] attached=True; edge 7: comps=1 sizes=[6956] attached=True;
+   RESULT seed 101 poly 49: every chamber is one grid component in both of its vertex grids and attached to its edge: True
+== seed 101 poly 57 n=5 interior angles/pi=[0.953 0.098 0.946 0.946 0.058] edge lengths/scale=[0.1891 0.0094 1.64   0.0631 1.5242]
+   vertex 0 (angle 0.953 pi): labels for r<1e-2*scale: [0, 4] ; edge 4: comps=1 sizes=[5653] attached=True; edge 0: comps=1 sizes=[5560] attached=True;
+   vertex 1 (angle 0.098 pi): labels for r<1e-2*scale: [0, 1, 2] ; edge 0: comps=1 sizes=[5288] attached=True; edge 1: comps=1 sizes=[4338] attached=True;
+   vertex 2 (angle 0.946 pi): labels for r<1e-2*scale: [] ; edge 1: comps=0 sizes=[] attached=True; edge 2: comps=1 sizes=[80] attached=False;
+   vertex 3 (angle 0.946 pi): labels for r<1e-2*scale: [2, 3, 4] ; edge 2: comps=1 sizes=[5171] attached=True; edge 3: comps=1 sizes=[5001] attached=False;
+   vertex 4 (angle 0.058 pi): labels for r<1e-2*scale: [3, 4] ; edge 3: comps=1 sizes=[4744] attached=True; edge 4: comps=2 sizes=[5191, 13] attached=False;
+   RESULT seed 101 poly 57: every chamber is one grid component in both of its vertex grids and attached to its edge: False

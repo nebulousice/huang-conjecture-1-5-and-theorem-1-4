@@ -1,0 +1,3 @@
+# k2_exposure trapezoid seed 303 numpy 2.5.5 python 3.12.10
+SKIP trap16 (1, 3) Shape of array too small to calculate a numerical gradient, at least (edge_order + 1) elements are required.
+TOTAL {'shapes': 30, 'triples': 118, 'exposed': 36, 'balanced': 0, 'shapes_exposed': {0: 0, 1: 24, 2: 6, 3: 0, 4: 0}, 'far_max': 4, 'far_max_exposed': 4, 'far_max_notexposed': 0, 'far_nonmax': 5, 'lens_cases': 0, 'lens_ok': 0, 'min_margin': np.float64(0.20983216866348608), 'births': 0}

@@ -1,0 +1,10 @@
+# kexp5_cornercut extreme seed 302 numpy 2.5.5 python 3.12.10 FS (0.0, 0.05, 0.1, 0.2, 0.3, 0.4, 0.48)
+CUT-FAIL ext0 c=1 exposed=True farmax=0
+CUT-FAIL ext3 c=0 exposed=True farmax=0
+CUT-FAIL ext8 c=2 exposed=True farmax=1
+CUT-FAIL ext10 c=3 exposed=True farmax=0
+CUT-FAIL ext13 c=2 exposed=True farmax=0
+CUT-FAIL ext15 c=1 exposed=True farmax=0
+CUT-FAIL ext32 c=0 exposed=True farmax=1
+CUT-FAIL ext32 c=3 exposed=True farmax=0
+TOTAL {'all': {'n': 144, 'ok': 134, 'hist': {0.0: 119, None: 10, 0.2: 5, 0.3: 3, 0.48: 1, 0.4: 3, 0.1: 2, 0.05: 1}}, 'exposed': {'n': 51, 'ok': 43, 'hist': {None: 8, 0.0: 30, 0.2: 4, 0.3: 3, 0.48: 1, 0.4: 3, 0.1: 2}}, 'farmax': {'n': 11, 'ok': 9, 'hist': {0.2: 3, 0.3: 1, None: 2, 0.1: 1, 0.0: 4}}, 'shapes': 36}

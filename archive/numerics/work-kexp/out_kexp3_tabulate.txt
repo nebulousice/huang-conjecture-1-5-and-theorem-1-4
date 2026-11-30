@@ -1,0 +1,24 @@
+random_seed301
+  kexp1: triples 144 exposed 47 (BZ holds 33) nonexposed 97 (BZ holds 73) farmax 8 (BZ holds 4)
+  kexp2: triples 142 exposed 47 (BZE holds 37) nonexposed 95 (BZE holds 82) skipped 2; exposed with cc' ridge on A' 11; exposed without 36 (BZE holds 32)
+  exposed triples failing both tests: 10  [('rand10', 3), ('rand18', 0), ('rand18', 3), ('rand19', 1), ('rand28', 2), ('rand3', 3), ('rand32', 2), ('rand32', 3), ('rand8', 0), ('rand8', 1)]
+  farmax triples failing BZ: 4, of these also failing BZE: 3  [('rand18', 3), ('rand32', 3), ('rand8', 0)]
+  farmax triples failing kexp5: 2 [('rand18', 3), ('rand8', 0)]; failing kexp1, kexp2 and kexp5: 2 [('rand18', 3), ('rand8', 0)]
+extreme_seed302
+  kexp1: triples 144 exposed 51 (BZ holds 30) nonexposed 93 (BZ holds 89) farmax 11 (BZ holds 4)
+  kexp2: triples 144 exposed 51 (BZE holds 42) nonexposed 93 (BZE holds 84) skipped 0; exposed with cc' ridge on A' 15; exposed without 36 (BZE holds 31)
+  exposed triples failing both tests: 7  [('ext2', 2), ('ext20', 2), ('ext3', 0), ('ext32', 3), ('ext5', 0), ('ext8', 2), ('ext8', 3)]
+  farmax triples failing BZ: 7, of these also failing BZE: 4  [('ext2', 2), ('ext20', 2), ('ext5', 0), ('ext8', 2)]
+  farmax triples failing kexp5: 2 [('ext32', 0), ('ext8', 2)]; failing kexp1, kexp2 and kexp5: 1 [('ext8', 2)]
+trapezoid_seed303
+  kexp1: triples 120 exposed 36 (BZ holds 30) nonexposed 84 (BZ holds 74) farmax 4 (BZ holds 3)
+  kexp2: triples 118 exposed 36 (BZE holds 31) nonexposed 82 (BZE holds 76) skipped 2; exposed with cc' ridge on A' 6; exposed without 30 (BZE holds 27)
+  exposed triples failing both tests: 2  [('trap12', 1), ('trap12', 2)]
+  farmax triples failing BZ: 1, of these also failing BZE: 1  [('trap12', 2)]
+  farmax triples failing kexp5: 0 []; failing kexp1, kexp2 and kexp5: 0 []
+isosceles_seed0
+  kexp1: triples 120 exposed 36 (BZ holds 28) nonexposed 84 (BZ holds 76) farmax 6 (BZ holds 4)
+  kexp2: triples 64 exposed 22 (BZE holds 18) nonexposed 42 (BZE holds 34) skipped 56; exposed with cc' ridge on A' 6; exposed without 16 (BZE holds 14)
+  exposed triples failing both tests: 4  [('iso b=0.20 s=0.96', 0), ('iso b=0.26 s=0.96', 0), ('iso b=0.74 s=0.96', 2), ('iso b=0.80 s=0.96', 2)]
+  farmax triples failing BZ: 2, of these also failing BZE: 2  [('iso b=0.26 s=0.96', 0), ('iso b=0.74 s=0.96', 2)]
+  farmax triples failing kexp5: 0 []; failing kexp1, kexp2 and kexp5: 0 []

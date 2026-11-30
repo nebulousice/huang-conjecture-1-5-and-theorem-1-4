@@ -1,0 +1,20 @@
+# q2_recheck N=2400 numpy 2.5.5
+rand33                       angles/pi=[0.176 0.681 0.427 0.717] len=[1.    0.443 0.426 0.983] cases=['case3', 'case3'] closure=1.9e-15 | J=2 tri_max={(1, 2, 3): 1, (0, 1, 3): 1} tri_in={(0, 1, 2): 1, (0, 2, 3): 1, (1, 2, 3): 1, (0, 1, 3): 1} tri_X={(0, 1, 2): 1, (0, 2, 3): 1, (1, 2, 3): 1, (0, 1, 3): 1} ndiag=1 ridgepts=[0, 1] births=0 other=0 minab(max)=11.5517 minab(all)=11.5517 minsin=0.9974 
+TOTAL random seed12 rand33 N=2400 {'polys': 1, 'T1': 1, 'T1p': 1, 'T1X': 1, 'J2': 1, 'ndiag1': 1, 'births': 0, 'othermid': 0} minab(maximal deaths)=11.5517 minab(all deaths)=11.5517 min sin(crossing)=0.9974
+   tie (0, 1, 2) nonmax in z=(-2.312768,-0.001315) level -0.418159 death a+b=33.136187713955636
+   tie (0, 2, 3) nonmax in z=(-2.314809,0.000029) level -0.418113 min a+b=None
+   tie (1, 2, 3) max in z=(-2.314704,-0.001437) level -0.417372 death a+b=11.551733099193765
+   tie (0, 1, 3) max in z=(-2.312762,0.000029) level -0.417503 min a+b=None
+   diag ridge points {(0, 2): 0, (1, 3): 1}  vertices [0j, (-2.3822+0.6751j), (-3.2033-0.0533j), (-2.3413-0.6618j)]
+ext52                        angles/pi=[0.483 0.044 0.958 0.515] len=[1.    0.928 0.074 0.128] cases=['case3', 'case3'] closure=3.9e-15 | J=2 tri_max={(0, 1, 2): 1, (0, 2, 3): 1} tri_in={(0, 1, 2): 1, (0, 2, 3): 1, (1, 2, 3): 1, (0, 1, 3): 1} tri_X={(0, 1, 2): 1, (0, 2, 3): 1, (1, 2, 3): 1, (0, 1, 3): 1} ndiag=1 ridgepts=[1, 0] births=0 other=0 minab(max)=1.5743 minab(all)=1.3305 minsin=0.8332 
+TOTAL extreme seed22 ext52 N=2400 {'polys': 1, 'T1': 1, 'T1p': 1, 'T1X': 1, 'J2': 1, 'ndiag1': 1, 'births': 0, 'othermid': 0} minab(maximal deaths)=1.5743 minab(all deaths)=1.3305 min sin(crossing)=0.8332
+   tie (0, 1, 2) max in z=(-0.268564,-0.156071) level -0.212716 death a+b=1.574257551651335
+   tie (0, 2, 3) max in z=(-0.251804,-0.161865) level -0.217439 min a+b=None
+   tie (1, 2, 3) nonmax in z=(-0.254313,-0.147549) level -0.226276 death a+b=1.3304590018680376
+   tie (0, 1, 3) nonmax in z=(-0.253211,-0.163080) level -0.218454 min a+b=None
+   diag ridge points {(0, 2): 1, (1, 3): 0}  vertices [0j, (-3.3527+1.1884j), (-0.4231-0.3289j), (-0.1745-0.4186j)]
+ext9                         angles/pi=[0.044 0.401 0.608 0.947] len=[1.    0.001 0.82  0.182] cases=['case3', 'case4'] closure=1.4e-15 | J=2 tri_max={(0, 1, 2): 1, (0, 2, 3): 1} tri_in={(0, 1, 2): 1, (0, 2, 3): 1} tri_X={(0, 1, 2): 1, (0, 2, 3): 1} ndiag=1 ridgepts=[1203, 0] births=0 other=0 minab(max)=None minab(all)=None minsin=0.8274 
+TOTAL extreme seed21 ext9 N=2400 {'polys': 1, 'T1': 1, 'T1p': 1, 'T1X': 1, 'J2': 1, 'ndiag1': 1, 'births': 0, 'othermid': 0} minab(maximal deaths)=inf minab(all deaths)=inf min sin(crossing)=0.8274
+   tie (0, 1, 2) max in z=(-3.935357,0.117013) level -0.021236 min a+b=None
+   tie (0, 2, 3) max in z=(-0.712487,-0.032560) level -0.035348 min a+b=None
+   diag ridge points {(0, 2): 1203, (1, 3): 0}  vertices [0j, (-3.9382+0.12j), (-3.9367+0.1146j), (-0.7126-0.0776j)]

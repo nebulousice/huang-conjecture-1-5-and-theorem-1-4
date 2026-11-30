@@ -1,0 +1,14 @@
+# kexp1_pencil parallelogram seed 0 numpy 2.5.5 python 3.12.10 UMIN 0.020 NE 220
+BZ-FAIL pgram b=0.20 s=0.50 c=0 exposed=False margin=-0.130 wind=-1 ties=1 farmax=0 worst=4 mu in [0.845, 0.850] (2 values)
+BZ-FAIL pgram b=0.20 s=0.50 c=2 exposed=False margin=-0.130 wind=-1 ties=1 farmax=0 worst=4 mu in [0.845, 0.850] (2 values)
+BZ-FAIL pgram b=0.30 s=0.50 c=0 exposed=False margin=-0.269 wind=0 ties=0 farmax=0 worst=4 mu in [0.365, 0.745] (77 values)
+BZ-FAIL pgram b=0.30 s=0.50 c=2 exposed=False margin=-0.269 wind=0 ties=0 farmax=0 worst=4 mu in [0.365, 0.745] (77 values)
+BZ-FAIL pgram b=0.40 s=0.50 c=0 exposed=False margin=-0.451 wind=0 ties=0 farmax=0 worst=4 mu in [0.455, 0.605] (31 values)
+BZ-FAIL pgram b=0.40 s=0.50 c=2 exposed=False margin=-0.451 wind=0 ties=0 farmax=0 worst=4 mu in [0.455, 0.605] (31 values)
+BZ-FAIL pgram b=0.60 s=0.50 c=0 exposed=False margin=-0.451 wind=0 ties=0 farmax=0 worst=4 mu in [0.395, 0.545] (31 values)
+BZ-FAIL pgram b=0.60 s=0.50 c=2 exposed=False margin=-0.451 wind=0 ties=0 farmax=0 worst=4 mu in [0.395, 0.545] (31 values)
+BZ-FAIL pgram b=0.70 s=0.50 c=0 exposed=False margin=-0.269 wind=0 ties=0 farmax=0 worst=4 mu in [0.255, 0.635] (77 values)
+BZ-FAIL pgram b=0.70 s=0.50 c=2 exposed=False margin=-0.269 wind=0 ties=0 farmax=0 worst=4 mu in [0.255, 0.635] (77 values)
+BZ-FAIL pgram b=0.80 s=0.50 c=0 exposed=False margin=-0.130 wind=-1 ties=1 farmax=0 worst=4 mu in [0.150, 0.155] (2 values)
+BZ-FAIL pgram b=0.80 s=0.50 c=2 exposed=False margin=-0.130 wind=-1 ties=1 farmax=0 worst=4 mu in [0.150, 0.155] (2 values)
+TOTAL {'shapes': 27, 'triples': 108, 'exposed': 27, 'bz_exposed': 27, 'bz_nonexposed': 69, 'nonexposed': 81, 'farmax': 0, 'bz_farmax': 0, 'wind': {-1: 62, 0: 46}, 'bz_by_wind': {-1: 58, 0: 38}, 'ties_hist': {0: 80, 1: 28}}

@@ -1,0 +1,4 @@
+# k1_farbranch isosceles seed 0 numpy 2.5.5 python 3.12.10
+FLAG iso b=0.50 s=0.96 ang/pi=[0.5 0.5 0.5 0.5] {'ridge_far': 300, 'ridge_far_Jge0': 16, 'far': 322, 'far_Jge0': 16, 'far_Jge0_bad': 0, 'maxK': -1.2961658097046365, 'dsign': 0, 'arcs': 2}
+TOTAL {'ridge_far': 1614, 'ridge_far_Jge0': 16, 'far': 4420, 'far_Jge0': 64, 'far_Jge0_bad': 0, 'maxK': -1.1115651592948692, 'dsign': 0, 'arcs': 30}
+TIES [(('death_mid', 'far', 'max'), 6), (('death_mid', 'far', 'nonmax'), 10), (('min', 'own', 'max'), 22), (('min', 'own', 'nonmax'), 4)]

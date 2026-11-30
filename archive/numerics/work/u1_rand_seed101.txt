@@ -1,0 +1,61 @@
+poly   0 n=5 int.angles/pi=[0.81 0.37 0.72 0.83 0.27] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=mmm births(act/all)=0/0 
+poly   1 n=8 int.angles/pi=[0.97 0.56 0.95 0.5  0.97 0.97 0.97 0.12] comps=[1, 1, 1, 1, 1, 1, 1, 1] own=True nonadj=5(n-3=5) act_ties=mddddd births(act/all)=0/0 
+poly   2 n=8 int.angles/pi=[0.97 0.5  0.62 0.97 0.97 0.77 0.72 0.48] comps=[1, 1, 1, 1, 1, 1, 0, 1] own=True nonadj=5(n-3=5) act_ties=mdddm births(act/all)=0/0 
+poly   3 n=7 int.angles/pi=[0.37 0.91 0.92 0.97 0.44 0.42 0.97] comps=[1, 1, 1, 0, 1, 1, 1] own=True nonadj=4(n-3=4) act_ties=ddmd births(act/all)=0/0 
+poly   4 n=5 int.angles/pi=[0.97 0.58 0.43 0.69 0.32] comps=[2, 0, 1, 0, 2] own=False nonadj=2(n-3=2) act_ties=m births(act/all)=0/0 FLAG
+poly   5 n=5 int.angles/pi=[0.15 0.89 0.64 0.36 0.97] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=mdm births(act/all)=0/0 
+poly   6 n=6 int.angles/pi=[0.97 0.64 0.78 0.47 0.94 0.19] comps=[1, 1, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=ddmd births(act/all)=0/0 
+poly   7 n=7 int.angles/pi=[0.34 0.97 0.97 0.92 0.09 0.86 0.86] comps=[0, 1, 1, 1, 1, 1, 1] own=True nonadj=4(n-3=4) act_ties=dmmm births(act/all)=0/0 
+poly   8 n=5 int.angles/pi=[0.97 0.09 0.89 0.97 0.09] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=dmd births(act/all)=0/0 
+poly   9 n=7 int.angles/pi=[0.77 0.97 0.97 0.34 0.97 0.79 0.19] comps=[1, 1, 1, 1, 1, 1, 1] own=True nonadj=4(n-3=4) act_ties=dmmdd births(act/all)=0/0 
+poly  10 n=7 int.angles/pi=[0.45 0.97 0.58 0.88 0.31 0.97 0.84] comps=[1, 1, 1, 1, 1, 1, 1] own=True nonadj=4(n-3=4) act_ties=dmddm births(act/all)=0/0 
+poly  11 n=6 int.angles/pi=[0.4  0.86 0.6  0.97 0.9  0.27] comps=[1, 1, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=ddmd births(act/all)=0/0 
+poly  12 n=8 int.angles/pi=[0.84 0.97 0.57 0.97 0.97 0.97 0.25 0.46] comps=[1, 1, 1, 1, 1, 1, 1, 1] own=True nonadj=5(n-3=5) act_ties=dddmdd births(act/all)=0/0 
+poly  13 n=8 int.angles/pi=[0.92 0.97 0.97 0.28 0.62 0.31 0.97 0.97] comps=[1, 1, 1, 1, 1, 1, 1, 1] own=True nonadj=5(n-3=5) act_ties=dddmdd births(act/all)=0/0 
+poly  14 n=7 int.angles/pi=[0.39 0.78 0.79 0.97 0.13 0.97 0.97] comps=[1, 1, 1, 1, 0, 1, 1] own=True nonadj=4(n-3=4) act_ties=dmdd births(act/all)=0/0 
+poly  15 n=4 int.angles/pi=[0.3  0.88 0.71 0.11] comps=[0, 1, 1, 1] own=True nonadj=1(n-3=1) act_ties=dm births(act/all)=0/0 
+poly  16 n=4 int.angles/pi=[0.73 0.15 0.72 0.4 ] comps=[1, 1, 1, 1] own=True nonadj=1(n-3=1) act_ties=mm births(act/all)=0/0 
+poly  17 n=6 int.angles/pi=[0.83 0.43 0.79 0.71 0.97 0.27] comps=[1, 1, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=dmdd births(act/all)=0/0 
+poly  18 n=8 int.angles/pi=[0.97 0.97 0.97 0.97 0.86 0.21 0.68 0.37] comps=[1, 1, 1, 1, 1, 1, 1, 1] own=True nonadj=5(n-3=5) act_ties=mmmdmm births(act/all)=0/0 
+poly  19 n=7 int.angles/pi=[0.12 0.97 0.97 0.97 0.64 0.97 0.36] comps=[1, 1, 1, 1, 1, 1, 1] own=True nonadj=4(n-3=4) act_ties=dddmd births(act/all)=0/0 
+poly  20 n=5 int.angles/pi=[0.41 0.89 0.61 0.97 0.12] comps=[1, 0, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=md births(act/all)=0/0 
+poly  21 n=6 int.angles/pi=[0.06 0.94 0.84 0.97 0.39 0.8 ] comps=[2, 1, 1, 1, 0, 1] own=True nonadj=3(n-3=3) act_ties=dmd births(act/all)=0/0 FLAG
+poly  22 n=4 int.angles/pi=[0.97 0.26 0.58 0.19] comps=[1, 1, 1, 1] own=True nonadj=1(n-3=1) act_ties=md births(act/all)=0/0 
+poly  23 n=7 int.angles/pi=[0.2  0.8  0.97 0.97 0.97 0.13 0.97] comps=[1, 1, 1, 1, 0, 0, 1] own=True nonadj=3(n-3=4) act_ties=mmm births(act/all)=0/0 
+poly  24 n=5 int.angles/pi=[0.67 0.66 0.8  0.75 0.12] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=ddm births(act/all)=0/0 
+poly  25 n=6 int.angles/pi=[0.96 0.59 0.97 0.63 0.55 0.3 ] comps=[1, 1, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=mddm births(act/all)=0/0 
+poly  26 n=6 int.angles/pi=[0.93 0.44 0.94 0.5  0.95 0.23] comps=[1, 1, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=mddd births(act/all)=0/0 
+poly  27 n=5 int.angles/pi=[0.92 0.62 0.34 0.94 0.19] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=mmd births(act/all)=0/0 
+poly  28 n=6 int.angles/pi=[0.77 0.58 0.97 0.45 0.84 0.39] comps=[0, 1, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=ddm births(act/all)=0/0 
+poly  29 n=8 int.angles/pi=[0.94 0.71 0.5  0.47 0.47 0.97 0.97 0.97] comps=[1, 1, 1, 1, 1, 1, 1, 1] own=True nonadj=5(n-3=5) act_ties=ddmddd births(act/all)=0/0 
+poly  30 n=5 int.angles/pi=[0.08 0.96 0.21 0.97 0.78] comps=[1, 1, 0, 1, 1] own=True nonadj=2(n-3=2) act_ties=dm births(act/all)=0/0 
+poly  31 n=4 int.angles/pi=[0.43 0.35 0.65 0.57] comps=[1, 1, 1, 1] own=True nonadj=1(n-3=1) act_ties=mm births(act/all)=0/0 
+poly  32 n=5 int.angles/pi=[0.96 0.32 0.92 0.58 0.21] comps=[0, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=ddm births(act/all)=0/0 
+poly  33 n=5 int.angles/pi=[0.83 0.15 0.97 0.88 0.17] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=mdm births(act/all)=0/0 
+poly  34 n=6 int.angles/pi=[0.3  0.63 0.97 0.63 0.5  0.97] comps=[1, 1, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=dmdd births(act/all)=0/0 
+poly  35 n=8 int.angles/pi=[0.11 0.97 0.9  0.97 0.96 0.65 0.47 0.97] comps=[1, 1, 1, 1, 1, 1, 0, 1] own=True nonadj=5(n-3=5) act_ties=dmmmm births(act/all)=0/0 
+poly  36 n=4 int.angles/pi=[0.12 0.96 0.49 0.42] comps=[1, 1, 1, 1] own=True nonadj=1(n-3=1) act_ties=dm births(act/all)=0/0 
+poly  37 n=7 int.angles/pi=[0.95 0.44 0.76 0.73 0.86 0.48 0.78] comps=[1, 0, 1, 1, 1, 0, 1] own=True nonadj=4(n-3=4) act_ties=ddmd births(act/all)=0/0 
+poly  38 n=5 int.angles/pi=[0.05 0.97 0.97 0.46 0.55] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=mmm births(act/all)=0/0 
+poly  39 n=8 int.angles/pi=[0.23 0.79 0.97 0.97 0.97 0.38 0.97 0.73] comps=[1, 1, 1, 1, 1, 1, 1, 1] own=True nonadj=5(n-3=5) act_ties=mmdddd births(act/all)=0/0 
+poly  40 n=7 int.angles/pi=[0.71 0.53 0.97 0.41 0.63 0.78 0.97] comps=[0, 1, 1, 1, 1, 1, 1] own=True nonadj=4(n-3=4) act_ties=mmdm births(act/all)=0/0 
+poly  41 n=5 int.angles/pi=[0.96 0.13 0.73 0.21 0.97] comps=[1, 1, 1, 0, 1] own=True nonadj=2(n-3=2) act_ties=md births(act/all)=0/0 
+poly  42 n=8 int.angles/pi=[0.34 0.51 0.97 0.92 0.41 0.97 0.91 0.97] comps=[1, 1, 1, 1, 0, 1, 1, 1] own=True nonadj=5(n-3=5) act_ties=dmddd births(act/all)=0/0 
+poly  43 n=5 int.angles/pi=[0.97 0.28 0.22 0.58 0.96] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=dmd births(act/all)=0/0 
+poly  44 n=4 int.angles/pi=[0.42 0.25 0.48 0.85] comps=[1, 1, 1, 1] own=True nonadj=1(n-3=1) act_ties=md births(act/all)=0/0 
+poly  45 n=6 int.angles/pi=[0.85 0.12 0.97 0.91 0.97 0.18] comps=[1, 1, 1, 1, 0, 1] own=True nonadj=3(n-3=3) act_ties=mdm births(act/all)=0/0 
+poly  46 n=8 int.angles/pi=[0.97 0.49 0.84 0.97 0.97 0.26 0.73 0.76] comps=[1, 1, 1, 1, 1, 1, 1, 1] own=True nonadj=5(n-3=5) act_ties=ddmddm births(act/all)=0/0 
+poly  47 n=6 int.angles/pi=[0.97 0.27 0.83 0.6  0.39 0.93] comps=[1, 0, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=dmd births(act/all)=0/0 
+poly  48 n=7 int.angles/pi=[0.97 0.97 0.95 0.16 0.92 0.86 0.18] comps=[1, 1, 1, 1, 1, 1, 1] own=True nonadj=4(n-3=4) act_ties=mmmmm births(act/all)=0/0 
+poly  49 n=8 int.angles/pi=[0.93 0.58 0.52 0.97 0.85 0.96 0.69 0.48] comps=[1, 0, 1, 1, 1, 0, 2, 1] own=True nonadj=5(n-3=5) act_ties=mdmdm births(act/all)=0/0 FLAG
+poly  50 n=5 int.angles/pi=[0.13 0.97 0.84 0.45 0.61] comps=[0, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=mm births(act/all)=0/0 
+poly  51 n=5 int.angles/pi=[0.08 0.69 0.88 0.84 0.5 ] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=mdd births(act/all)=0/0 
+poly  52 n=6 int.angles/pi=[0.39 0.23 0.97 0.97 0.47 0.97] comps=[1, 1, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=dmdd births(act/all)=0/0 
+poly  53 n=5 int.angles/pi=[0.22 0.54 0.69 0.97 0.58] comps=[1, 1, 1, 1, 1] own=True nonadj=2(n-3=2) act_ties=mmd births(act/all)=0/0 
+poly  54 n=4 int.angles/pi=[0.62 0.33 0.88 0.17] comps=[1, 0, 1, 1] own=True nonadj=1(n-3=1) act_ties=m births(act/all)=0/0 
+poly  55 n=6 int.angles/pi=[0.97 0.97 0.67 0.37 0.17 0.86] comps=[1, 1, 1, 1, 0, 1] own=True nonadj=3(n-3=3) act_ties=mmm births(act/all)=0/0 
+poly  56 n=4 int.angles/pi=[0.83 0.17 0.43 0.57] comps=[1, 1, 1, 1] own=True nonadj=1(n-3=1) act_ties=mm births(act/all)=0/0 
+poly  57 n=5 int.angles/pi=[0.95 0.1  0.95 0.95 0.06] comps=[0, 0, 3, 0, 4] own=False nonadj=2(n-3=2) act_ties=m births(act/all)=0/0 FLAG
+poly  58 n=6 int.angles/pi=[0.71 0.39 0.82 0.21 0.89 0.97] comps=[1, 1, 1, 1, 1, 1] own=True nonadj=3(n-3=3) act_ties=mmmm births(act/all)=0/0 
+poly  59 n=8 int.angles/pi=[0.19 0.97 0.95 0.94 0.23 0.97 0.85 0.9 ] comps=[1, 1, 1, 1, 1, 1, 1, 0] own=True nonadj=4(n-3=5) act_ties=ddmmd births(act/all)=0/0 
+TOTAL {'polys': 60, 'flag': 4, 'act': 215, 'act_birth': 0, 'all_ties': 754, 'all_birth': 0} hist {('min', True): 104, ('min', False): 282, ('death', False): 257, ('death', True): 111}

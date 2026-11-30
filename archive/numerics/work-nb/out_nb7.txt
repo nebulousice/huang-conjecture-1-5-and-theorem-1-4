@@ -1,0 +1,10 @@
+# nb7_check_k numpy 2.5.5 python 3.12.10
+nearpi6    ang/pi=[0.1162 0.97   0.6214 0.2924] c0 grid: 465 pts J>0, max(g_c-g_c')=-0.3466 | c0 S_30: 4 pts J>=0, max(g_c-g_c')=-0.3534
+nearpi19   ang/pi=[0.3707 0.1318 0.9624 0.5352] c1 grid: 149 pts J>0, max(g_c-g_c')=-0.3724 | c1 S_01: 8 pts J>=0, max(g_c-g_c')=-0.3844
+nearpi28   ang/pi=[0.3652 0.5857 0.0707 0.9784] c2 grid: 13 pts J>0, max(g_c-g_c')=-0.3692 | c2 S_12: 1 pts J>=0, max(g_c-g_c')=-0.3535
+nearpi31   ang/pi=[0.9832 0.6389 0.2429 0.1351] c3 grid: 546 pts J>0, max(g_c-g_c')=-0.2385 | c3 S_23: 14 pts J>=0, max(g_c-g_c')=-0.2640
+nearpi32   ang/pi=[0.5208 0.9865 0.3928 0.0999] c1 grid: 300 pts J>0, max(g_c-g_c')=-0.2360 | c1 S_21: 5 pts J>=0, max(g_c-g_c')=-0.3911
+nearpi35   ang/pi=[0.4297 0.2404 0.9879 0.342 ] c1 grid: 127 pts J>0, max(g_c-g_c')=-0.5200 | c1 S_01: 5 pts J>=0, max(g_c-g_c')=-0.5431
+random14   ang/pi=[0.1198 0.2846 0.6008 0.9948] c3 grid: 534 pts J>0, max(g_c-g_c')=-0.1689 | c3 S_03: 20 pts J>=0, max(g_c-g_c')=-0.1927
+random24   ang/pi=[0.2071 0.4957 0.3377 0.9595] c3 grid: 183 pts J>0, max(g_c-g_c')=-0.5358 | c3 S_03: 8 pts J>=0, max(g_c-g_c')=-0.5656
+TOTAL {'shapes': 8, 'curve_pts_Jge0': 65, 'grid_pts': 80908, 'grid_Jgt0': 2317} worst on curves -0.1927 worst on grid -0.1689

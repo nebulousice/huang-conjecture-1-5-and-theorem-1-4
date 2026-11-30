@@ -1,0 +1,42 @@
+# kexp2_pencilE isosceles seed 0 numpy 2.5.5 python 3.12.10 UMIN 0.020 AMIN 0.020 NE 220
+SKIP iso b=0.08 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.08 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.14 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.14 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.20 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.20 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+BZE-FAIL iso b=0.20 s=0.96 c=0 exposed=True margin=0.259 ridge_cc'=32/134 worst=4 mu in [0.485, 0.515] (7 values)
+BZE-FAIL iso b=0.20 s=0.96 c=2 exposed=False margin=-0.497 ridge_cc'=32/134 worst=4 mu in [0.480, 0.520] (9 values)
+SKIP iso b=0.26 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.26 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+BZE-FAIL iso b=0.26 s=0.96 c=0 exposed=True margin=0.417 ridge_cc'=0/138 worst=4 mu in [0.335, 0.665] (10 values)
+BZE-FAIL iso b=0.26 s=0.96 c=1 exposed=False margin=-0.026 ridge_cc'=17/193 worst=4 mu in [0.215, 0.380] (34 values)
+BZE-FAIL iso b=0.26 s=0.96 c=2 exposed=False margin=-0.675 ridge_cc'=0/138 worst=4 mu in [0.340, 0.660] (8 values)
+BZE-FAIL iso b=0.26 s=0.96 c=3 exposed=False margin=-0.026 ridge_cc'=17/193 worst=4 mu in [0.620, 0.785] (34 values)
+SKIP iso b=0.32 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.32 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.38 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.38 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.44 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.44 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.56 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.56 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.62 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.62 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.68 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.68 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.74 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.74 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+BZE-FAIL iso b=0.74 s=0.96 c=0 exposed=False margin=-0.675 ridge_cc'=0/138 worst=4 mu in [0.340, 0.660] (8 values)
+BZE-FAIL iso b=0.74 s=0.96 c=1 exposed=False margin=-0.026 ridge_cc'=17/193 worst=4 mu in [0.620, 0.785] (34 values)
+BZE-FAIL iso b=0.74 s=0.96 c=2 exposed=True margin=0.417 ridge_cc'=0/138 worst=4 mu in [0.335, 0.665] (10 values)
+BZE-FAIL iso b=0.74 s=0.96 c=3 exposed=False margin=-0.026 ridge_cc'=17/193 worst=4 mu in [0.215, 0.380] (34 values)
+SKIP iso b=0.80 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.80 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+BZE-FAIL iso b=0.80 s=0.96 c=0 exposed=False margin=-0.497 ridge_cc'=32/134 worst=4 mu in [0.480, 0.520] (9 values)
+BZE-FAIL iso b=0.80 s=0.96 c=2 exposed=True margin=0.259 ridge_cc'=32/134 worst=4 mu in [0.485, 0.515] (7 values)
+SKIP iso b=0.86 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.86 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.92 s=0.04 1 index 0 is out of bounds for axis 0 with size 0
+SKIP iso b=0.92 s=0.04 3 index 0 is out of bounds for axis 0 with size 0
+TOTAL {'shapes': 30, 'triples': 64, 'exposed': 22, 'bzE_exposed': 18, 'nonexposed': 42, 'bzE_nonexposed': 34, 'skipped': 56, 'exposed_with_ccp_ridge': 6, 'bzE_exposed_no_ridge': 14, 'exposed_no_ridge': 16}

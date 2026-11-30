@@ -1,0 +1,6 @@
+# k1_farbranch parallelogram seed 0 numpy 2.5.5 python 3.12.10
+FLAG pgram b=0.40 s=0.95 ang/pi=[0.6 0.4 0.6 0.4] {'ridge_far': 292, 'ridge_far_Jge0': 14, 'far': 300, 'far_Jge0': 14, 'far_Jge0_bad': 0, 'maxK': -1.2848621995375635, 'dsign': 0, 'arcs': 2}
+FLAG pgram b=0.50 s=0.95 ang/pi=[0.5 0.5 0.5 0.5] {'ridge_far': 300, 'ridge_far_Jge0': 18, 'far': 360, 'far_Jge0': 20, 'far_Jge0_bad': 0, 'maxK': -1.2636676392830917, 'dsign': 0, 'arcs': 2}
+FLAG pgram b=0.60 s=0.95 ang/pi=[0.4 0.6 0.4 0.6] {'ridge_far': 292, 'ridge_far_Jge0': 14, 'far': 300, 'far_Jge0': 14, 'far_Jge0_bad': 0, 'maxK': -1.2848621995375642, 'dsign': 0, 'arcs': 2}
+TOTAL {'ridge_far': 1820, 'ridge_far_Jge0': 46, 'far': 3692, 'far_Jge0': 66, 'far_Jge0_bad': 0, 'maxK': -1.1650922231705763, 'dsign': 0, 'arcs': 24}
+TIES [(('death_mid', 'far', 'nonmax'), 8), (('min', 'own', 'max'), 20)]

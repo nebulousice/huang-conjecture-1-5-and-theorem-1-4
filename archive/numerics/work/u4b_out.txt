@@ -1,0 +1,14 @@
+== seed 101 poly 4 angles/pi [0.97  0.584 0.432 0.691 0.323] len/scale [0.8909 0.0066 1.9616 0.0033 1.0734]
+   vertex 1 edge 0: component sizes [11653] | attached at every radius < len/2
+   vertex 1 edge 1: component sizes [9898] | attached at every radius < len/2
+   vertex 3 edge 2: component sizes [10287, 15, 2] | minor comp size 15 at r/scale=7.44e-01 theta/alpha=0.996, neighbour labels [-1, 0, 2, 4], max top-two gap 3.5e-02 | minor comp size 2 at r/scale=2.82e-01 theta/alpha=0.988, neighbour labels [-1, 2, 4], max top-two gap 6.4e-04 | attachment fails at 19 radii, r/scale from 2.69e-01 to 7.09e-01, labels there [4], top-two gap up to 3.9e-03
+   vertex 3 edge 3: component sizes [8868] | attached at every radius < len/2
+== seed 101 poly 57 angles/pi [0.953 0.098 0.946 0.946 0.058] len/scale [0.1891 0.0094 1.64   0.0631 1.5242]
+   vertex 1 edge 0: component sizes [12091] | attached at every radius < len/2
+   vertex 1 edge 1: component sizes [9918] | attached at every radius < len/2
+   vertex 2 edge 1: component sizes [9367] | attached at every radius < len/2
+   vertex 2 edge 2: component sizes [10104] | attachment fails at 1 radii, r/scale from 4.66e-01 to 4.66e-01, labels there [4], top-two gap up to 1.3e-02
+   vertex 3 edge 2: component sizes [11477] | attachment fails at 7 radii, r/scale from 1.82e-01 to 2.43e-01, labels there [4], top-two gap up to 8.2e-03
+   vertex 3 edge 3: component sizes [11198] | attached at every radius < len/2
+   vertex 4 edge 3: component sizes [10869] | attached at every radius < len/2
+   vertex 4 edge 4: component sizes [11895, 29] | minor comp size 29 at r/scale=1.06e+00 theta/alpha=0.054, neighbour labels [-1, 0, 2, 4], max top-two gap 3.0e-02 | attached at every radius < len/2

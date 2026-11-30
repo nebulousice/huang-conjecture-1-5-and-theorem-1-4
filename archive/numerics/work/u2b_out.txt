@@ -1,0 +1,2 @@
+triangle, 3 interior atoms NG=900 component sizes per label (largest first): [[15282, 2, 1, 1], [357129], [6839, 4, 1, 1]]
+quadrilateral, 1 interior atom NG=900 component sizes per label (largest first): [[231869], [189024], [4783], [6454, 6]]
